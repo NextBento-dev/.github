@@ -5,7 +5,6 @@ A Next.js 16 boilerplate to build your SaaS, AI tool, or web app and ship fast.
 ## Repositories
 
 - **[nextbento](https://github.com/nextbento/nextbento)** — Main boilerplate: auth, Stripe subscriptions, team management, dashboard, blog, SEO
-- **[nextbento-landing](https://github.com/nextbento/nextbento-landing)** — Marketing site, docs, and purchase flow
 
 ## Tech Stack
 
