@@ -4,7 +4,7 @@ A Next.js 16 boilerplate to build your SaaS, AI tool, or web app and ship fast.
 
 ## Repositories
 
-- **[nextbento](https://github.com/nextbento/nextbento)** — Main boilerplate: auth, Stripe subscriptions, team management, dashboard, blog, SEO
+- **[nextbento](https://github.com/NextBento-dev/nextbento)** — Main boilerplate: auth, Stripe subscriptions, team management, dashboard, blog, SEO
 
 ## Tech Stack
 
@@ -13,8 +13,8 @@ Next.js 16 · React 19 · TypeScript · Supabase · Stripe · Resend · shadcn/u
 ## Quick Start
 
 ```bash
-git clone https://github.com/nextbento/nextbento.git your-app-name
+git clone https://github.com/NextBento-dev/nextbento.git your-app-name
 cd your-app-name && pnpm install
 ```
 
-See the [nextbento README](https://github.com/nextbento/nextbento#readme) for full setup.
+See the [nextbento README](https://github.com/NextBento-dev/nextbento#readme) for full setup.
